@@ -52,7 +52,7 @@ I'm an Industrial and Production Engineer who transitioned into Applied AI and M
 
 ## 💼 Professional Experience
 
-* **AI Intern** @ *SkillBoost Africa* (NYSC placement)
+* **AI Intern** @ *SkillBoost Africa*
   * Developed Python-based automation scripts and predictive maintenance solutions.
 * **Assistant Quality Operator** @ *ICM Waters*
   * Executed statistical quality control checks and maintained preventive maintenance routines.
